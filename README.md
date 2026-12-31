@@ -124,6 +124,6 @@ The training splits are fixed in `configs/toce_splits.json` and `fluxion/field/s
 for DikeBreach they can be rebuilt from the Zenodo archives with the converters above. Retraining reproduces the recipes, not the
 released weights bit for bit.
 
-## License
+## Data licence
 
-Code: MIT (see `LICENSE`). DikeBreach test data: CC BY 4.0, from the datasets of Bentivoglio et al. cited above.
+DikeBreach test data: CC BY 4.0, from the datasets of Bentivoglio et al. cited above.
