@@ -1,0 +1,22 @@
+{
+ "dataset": "dikebreach_mesh",
+ "tag": "dikebreach_mesh_b",
+ "init_from": "dikebreach_mesh_a",
+ "seeds": {
+  "s0": 61,
+  "s1": 1,
+  "s2": 2
+ },
+ "model": {
+  "substeps": 1200
+ },
+ "train": {
+  "epochs": 3,
+  "kschedule": [
+   12
+  ],
+  "lr": 0.0001,
+  "patience": 15
+ },
+ "provenance": "Warm start from stage a, 1200 substeps (3 s), 3 epochs at pushforward k = 12. Stages a and b of the released Mesh weights ran the transport substep in an eager form that divides by the Manning coefficient instead of multiplying by its reciprocal (identical expression up to float32 rounding); stage c and every evaluation of the released weights use the substep of fluxion.field.model."
+}

@@ -1,0 +1,26 @@
+{
+  "name": "toce_stage2_finetune32",
+  "substeps": 32,
+  "model": {
+    "hidden": 96,
+    "local_layers": 6,
+    "h_ref": 0.005,
+    "stop_b0": -3.0,
+    "stop_gain": 1.0
+  },
+  "batch_size": 4,
+  "weight_decay": 1e-05,
+  "grad_clip": 1.0,
+  "input_noise": 0.02,
+  "collapse_guard": true,
+  "nan_guard": true,
+  "log_every": 300,
+  "train_split": "train",
+  "val_split": "val",
+  "seed": 0,
+  "lr": 0.0002,
+  "k_schedule": [6, 12, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24],
+  "patience": 15,
+  "score_init": true,
+  "init": null
+}

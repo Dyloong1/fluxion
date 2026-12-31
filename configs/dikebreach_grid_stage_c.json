@@ -1,0 +1,22 @@
+{
+ "dataset": "dikebreach_grid",
+ "tag": "dikebreach_grid_c",
+ "init_from": "dikebreach_grid_b",
+ "seeds": {
+  "s0": 61,
+  "s1": 1,
+  "s2": 2
+ },
+ "model": {
+  "substeps": 1800
+ },
+ "train": {
+  "epochs": 3,
+  "kschedule": [
+   12
+  ],
+  "lr": 0.0001,
+  "patience": 15
+ },
+ "provenance": "Warm start from stage b, 1800 substeps (1 s), 3 epochs at k = 12. Released weights: dikebreach_grid_s{0,1,2}.pt."
+}

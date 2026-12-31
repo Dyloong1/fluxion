@@ -1,0 +1,31 @@
+{
+ "dataset": "guadalupe",
+ "tag": "guadalupe_1",
+ "init_from": null,
+ "seeds": {
+  "s0": 61,
+  "s1": 1,
+  "s2": 2
+ },
+ "model": {
+  "substeps": 2400,
+  "depth_diff": 0.5,
+  "gate_b0": -3.0,
+  "thin": "hold",
+  "dv_mode": "conv",
+  "mom_state": "off",
+  "manning": "cell",
+  "chan_f": 0.35,
+  "live_depth": false
+ },
+ "train": {
+  "epochs": 22,
+  "kschedule": [
+   1
+  ],
+  "lr": 0.0005,
+  "patience": 15,
+  "es_init": true
+ },
+ "provenance": "From scratch, 2400 transport substeps per 240 s step (0.1 s), one-step loss (k = 1), early stopping on VAL with the starting weights as epoch -1."
+}

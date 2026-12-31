@@ -1,0 +1,528 @@
+{
+ "format": "fluxion/field/data.py run files",
+ "datasets": {
+  "dikebreach_mesh": {
+   "source": "Bentivoglio et al., Multi-scale hydraulic graph neural networks for flood modelling, NHESS 2025; Zenodo record 13326595; CC BY 4.0. Converted with fluxion/field/convert_mswe_gnn.py.",
+   "splits": {
+    "test": [
+     5,
+     6,
+     10,
+     13,
+     17,
+     19,
+     31,
+     32,
+     40,
+     44,
+     48,
+     50,
+     52,
+     53,
+     57,
+     59,
+     63,
+     71,
+     74,
+     77
+    ]
+   },
+   "files": {
+    "run_005.npz": {
+     "split": "test",
+     "run": 5,
+     "bytes": 3039591,
+     "sha256": "2d79abefad5752fccfc28c81aea7cff2431cf7c456c3654c4d9b59b02d200836"
+    },
+    "run_006.npz": {
+     "split": "test",
+     "run": 6,
+     "bytes": 6350217,
+     "sha256": "ad0177cbe99fa2da8da6af911acbf4cd9699c717fe5b0403b2229c57994c06b6"
+    },
+    "run_010.npz": {
+     "split": "test",
+     "run": 10,
+     "bytes": 3837289,
+     "sha256": "165c3ae592da93686c56c97bbf8fa5c6782691fc95ecbcdc21cadb22f94df6f1"
+    },
+    "run_013.npz": {
+     "split": "test",
+     "run": 13,
+     "bytes": 4644156,
+     "sha256": "267aab6c32d46152c2d1d2f52cd6dd2b83b9c61cf4523f1b3a06be4b50019631"
+    },
+    "run_017.npz": {
+     "split": "test",
+     "run": 17,
+     "bytes": 5140622,
+     "sha256": "5b94b0ce76db31ac350d81c3a4fe1c2fae27fe3f01b1ac1f6817128723e2bb54"
+    },
+    "run_019.npz": {
+     "split": "test",
+     "run": 19,
+     "bytes": 3607764,
+     "sha256": "7fe45efc7e4199e94e7a68fea9c48d35db1cec433668d9645cf1018fba45ffaf"
+    },
+    "run_031.npz": {
+     "split": "test",
+     "run": 31,
+     "bytes": 6851296,
+     "sha256": "e01bddab585b73adf31cd0b15e3db6ba0057f94654d8d6eed5b2e9c081f75020"
+    },
+    "run_032.npz": {
+     "split": "test",
+     "run": 32,
+     "bytes": 7289717,
+     "sha256": "89e0a3bc0236a3c064e83474ff979016d13f35347fe5ec2efdc33200b8e8e688"
+    },
+    "run_040.npz": {
+     "split": "test",
+     "run": 40,
+     "bytes": 3865143,
+     "sha256": "a1d8566f369909c3feb93e7f05c1cde1141db20b6f8768f12c392a816efc6513"
+    },
+    "run_044.npz": {
+     "split": "test",
+     "run": 44,
+     "bytes": 7244231,
+     "sha256": "5bb5431d826dc38dec2ba199a8a3a2c203654877d8e6681860f862afcc897957"
+    },
+    "run_048.npz": {
+     "split": "test",
+     "run": 48,
+     "bytes": 5367773,
+     "sha256": "7738add160dff518d8cade832f8e4df89d8af2f28f47379801fc23f4d5a0443a"
+    },
+    "run_050.npz": {
+     "split": "test",
+     "run": 50,
+     "bytes": 3235522,
+     "sha256": "223ec8da34c833754d39f88e107e2aca6b9e4ecc136a5179b0b6f1702ed47780"
+    },
+    "run_052.npz": {
+     "split": "test",
+     "run": 52,
+     "bytes": 7394013,
+     "sha256": "1ce728b06837aedfdc30049b36a075c08890e771492ae7cfb5b70dd3d81539bb"
+    },
+    "run_053.npz": {
+     "split": "test",
+     "run": 53,
+     "bytes": 4166881,
+     "sha256": "80e531f10050dfdd2ba46ccd4dd0f30fe863c3e8b8eb961a9b8f661e330a5069"
+    },
+    "run_057.npz": {
+     "split": "test",
+     "run": 57,
+     "bytes": 6346916,
+     "sha256": "7d3d1bf66a57e6e13980c27f03f9d88bd69e488475914be0a927c65a2685ce87"
+    },
+    "run_059.npz": {
+     "split": "test",
+     "run": 59,
+     "bytes": 3351879,
+     "sha256": "947bbacdb1015550869a2153384d4a33987dc7e0ee2bdb6512504242abc024ea"
+    },
+    "run_063.npz": {
+     "split": "test",
+     "run": 63,
+     "bytes": 5215923,
+     "sha256": "c78f1322e9a03a0841a4248f575cb601de9f2a4e06ca8bbd0421403f004af553"
+    },
+    "run_071.npz": {
+     "split": "test",
+     "run": 71,
+     "bytes": 6378901,
+     "sha256": "cc70839207cab7ad389c26fb509b6d68aa6260fa089fde094a80af5d8a00ec33"
+    },
+    "run_074.npz": {
+     "split": "test",
+     "run": 74,
+     "bytes": 3871791,
+     "sha256": "3c8c997a9854c397a51cb8e2e499c3c80ec6f5e5e6d7a0914231ce0c4b6ea8bd"
+    },
+    "run_077.npz": {
+     "split": "test",
+     "run": 77,
+     "bytes": 4129459,
+     "sha256": "060bf408fdf5ac46e389ed7cd63e7e9a7fe8abbe87ee3078815223bd326a03ad"
+    }
+   },
+   "n_files": 20,
+   "total_bytes": 101329084
+  },
+  "dikebreach_grid": {
+   "source": "Bentivoglio et al., Rapid spatio-temporal flood modelling via hydraulics-based graph neural networks, HESS 2023; Zenodo record 7764418; CC BY 4.0. Converted with fluxion/field/convert_swe_gnn.py.",
+   "splits": {
+    "test": [
+     500,
+     501,
+     502,
+     503,
+     504,
+     505,
+     506,
+     507,
+     508,
+     509,
+     510,
+     511,
+     512,
+     513,
+     514,
+     515,
+     516,
+     517,
+     518,
+     519
+    ],
+    "test_breach": [
+     10000,
+     10001,
+     10002,
+     10003,
+     10004,
+     10005,
+     10006,
+     10007,
+     10008,
+     10009,
+     10010,
+     10011,
+     10012,
+     10013,
+     10014,
+     10015,
+     10016,
+     10017,
+     10018,
+     10019,
+     10020
+    ],
+    "test_big": [
+     15001,
+     15002,
+     15003,
+     15004,
+     15005,
+     15006,
+     15007,
+     15008,
+     15009,
+     15010
+    ]
+   },
+   "files": {
+    "run_00500.npz": {
+     "split": "test",
+     "run": 500,
+     "bytes": 1362826,
+     "sha256": "9f52f962ce658696129dad12b5609676bb795d600541b92e96b5e0fc391557f9"
+    },
+    "run_00501.npz": {
+     "split": "test",
+     "run": 501,
+     "bytes": 1656577,
+     "sha256": "bbb812490f3fac64b3b3eefc511ae2d532e4450b38eca551fe240e2218bc6268"
+    },
+    "run_00502.npz": {
+     "split": "test",
+     "run": 502,
+     "bytes": 2843894,
+     "sha256": "61a62520465eefdb63ec91e47b12ecbe2ffd7ad22d3846874e234f906d9aa202"
+    },
+    "run_00503.npz": {
+     "split": "test",
+     "run": 503,
+     "bytes": 2531132,
+     "sha256": "621d69eb4c58a8d15c4512807d962906908c4ec16bc1073a6028d6863c3300a6"
+    },
+    "run_00504.npz": {
+     "split": "test",
+     "run": 504,
+     "bytes": 2050435,
+     "sha256": "88a80a4a2a023ebe06d6bb62576b4018e38654b4de0c6e1f7e4ba4dcc6b96c46"
+    },
+    "run_00505.npz": {
+     "split": "test",
+     "run": 505,
+     "bytes": 1640025,
+     "sha256": "067527a8aa8dd22b977c3fe8fa079bc1fb8094fce9e2653b77658fe0d14be1f3"
+    },
+    "run_00506.npz": {
+     "split": "test",
+     "run": 506,
+     "bytes": 2167042,
+     "sha256": "172e2692b9c9e91ffa5d25162245f44f238a7b6eb1d4b547238cbce6fe4f8cf2"
+    },
+    "run_00507.npz": {
+     "split": "test",
+     "run": 507,
+     "bytes": 1600688,
+     "sha256": "9ca95b393588136aaad373a4c2b6543b5adc126323b8c1d6894a17a3a6606cbf"
+    },
+    "run_00508.npz": {
+     "split": "test",
+     "run": 508,
+     "bytes": 1542144,
+     "sha256": "dca0ce38cff66baf548f7e0eb8868909b5ebc63bbfd44b9bf2f29ee06c7b9713"
+    },
+    "run_00509.npz": {
+     "split": "test",
+     "run": 509,
+     "bytes": 1329560,
+     "sha256": "258604389b241683120d5762a24577929a55d1b1e68ac0270b574a26b4a10cbd"
+    },
+    "run_00510.npz": {
+     "split": "test",
+     "run": 510,
+     "bytes": 1984795,
+     "sha256": "bface738ee1f2e1be0f198e23d520b4009a2f3f30b9ed3a7bc82e494d3eec694"
+    },
+    "run_00511.npz": {
+     "split": "test",
+     "run": 511,
+     "bytes": 3710286,
+     "sha256": "71f95ead7a5818ecdcc416f2274f3f4658fca21d97aee7c172a3d0a08ae741ba"
+    },
+    "run_00512.npz": {
+     "split": "test",
+     "run": 512,
+     "bytes": 1874163,
+     "sha256": "ca18b60d06d744189c50203728c9d357411cfd987ee658b24ad7fb8db9fdc220"
+    },
+    "run_00513.npz": {
+     "split": "test",
+     "run": 513,
+     "bytes": 3279139,
+     "sha256": "720742b0e203d4c828e0bcb3e9dfbf397fd4e4baa156d5bfbc38bb305f90878b"
+    },
+    "run_00514.npz": {
+     "split": "test",
+     "run": 514,
+     "bytes": 1934334,
+     "sha256": "978bf555adcafda2c5f9507f21c54235e868e1a526135e9a7a8d056a8c219428"
+    },
+    "run_00515.npz": {
+     "split": "test",
+     "run": 515,
+     "bytes": 1142505,
+     "sha256": "20e7faf6387122856a317e53d9bec723878a4c59b2e32251482f94ca828aacc6"
+    },
+    "run_00516.npz": {
+     "split": "test",
+     "run": 516,
+     "bytes": 1159750,
+     "sha256": "d1951e24b8a8df096321a28cb7e202ce1bf60d52da3a2f292736d5d5e6525d16"
+    },
+    "run_00517.npz": {
+     "split": "test",
+     "run": 517,
+     "bytes": 1359993,
+     "sha256": "435d092ae3975aabd3116a3db6095663fb344ee030540b947dcf69a2e999ac37"
+    },
+    "run_00518.npz": {
+     "split": "test",
+     "run": 518,
+     "bytes": 1425231,
+     "sha256": "2fe2f149a03ad37b3e482bf22a50bc909922c2e53c40b310e645fa21f7687674"
+    },
+    "run_00519.npz": {
+     "split": "test",
+     "run": 519,
+     "bytes": 3895227,
+     "sha256": "7c36631214b92e7c0c9bab5f5307e419d0f7c652be6a64162f00c4864f231e63"
+    },
+    "run_10000.npz": {
+     "split": "test_breach",
+     "run": 10000,
+     "bytes": 1442649,
+     "sha256": "d64751d591023b9e9f958c758491dd3b64c0242e7042e767bdf700b4946558af"
+    },
+    "run_10001.npz": {
+     "split": "test_breach",
+     "run": 10001,
+     "bytes": 1738913,
+     "sha256": "46fa46aa7c6afde0ce8b3cc9db0efc6f8233502f5d740feb8b95f06d7452064f"
+    },
+    "run_10002.npz": {
+     "split": "test_breach",
+     "run": 10002,
+     "bytes": 3267119,
+     "sha256": "1900bb8a7b197560fdc0114620995c13336d36d906b9d0acf57c12cc2dacbea1"
+    },
+    "run_10003.npz": {
+     "split": "test_breach",
+     "run": 10003,
+     "bytes": 4233380,
+     "sha256": "f96a5981698a28bbfe08aeb0ba642c80304855d2e2601d4eafe284522006a681"
+    },
+    "run_10004.npz": {
+     "split": "test_breach",
+     "run": 10004,
+     "bytes": 1902105,
+     "sha256": "59a6dadc61379254a4acd69a5301548085a4e1ac5d609cff81342e036f5f2840"
+    },
+    "run_10005.npz": {
+     "split": "test_breach",
+     "run": 10005,
+     "bytes": 1712738,
+     "sha256": "4672dea1fe432a1443d51fe49334d1bccb15f694ad911470b293aea0745c2786"
+    },
+    "run_10006.npz": {
+     "split": "test_breach",
+     "run": 10006,
+     "bytes": 3110553,
+     "sha256": "7430ebc5bdabf784a9cfe077e4afb73c9333973e30fa911a820b60fc993688a0"
+    },
+    "run_10007.npz": {
+     "split": "test_breach",
+     "run": 10007,
+     "bytes": 2814147,
+     "sha256": "0ff79cdfdaf9552b45be0078caaeab55ffb7e543aba406faa6cf4b9edfb56eeb"
+    },
+    "run_10008.npz": {
+     "split": "test_breach",
+     "run": 10008,
+     "bytes": 1985599,
+     "sha256": "ecf9dc0fbc51336bf4705b1692918beb85e7d94a11c4608f608935f5977e0e21"
+    },
+    "run_10009.npz": {
+     "split": "test_breach",
+     "run": 10009,
+     "bytes": 2527145,
+     "sha256": "faa526485d5e470ae67f76ac9c6352f5c53077c73ad86cdb9ed7ccd0013f4f07"
+    },
+    "run_10010.npz": {
+     "split": "test_breach",
+     "run": 10010,
+     "bytes": 2483625,
+     "sha256": "e2985819c5f4e8d51a0a7b9dfe8bea45c3af88834ddfdee152efce394f42764c"
+    },
+    "run_10011.npz": {
+     "split": "test_breach",
+     "run": 10011,
+     "bytes": 1974389,
+     "sha256": "77400ffe0e8f253f03ffa0f92e36543d7e83680fbd96f8acc4b41a8d78835987"
+    },
+    "run_10012.npz": {
+     "split": "test_breach",
+     "run": 10012,
+     "bytes": 1735255,
+     "sha256": "1a2b4a69ad045111ddc299d6e80a50364fa28c9766c8918f9e7af8bc0ce49e20"
+    },
+    "run_10013.npz": {
+     "split": "test_breach",
+     "run": 10013,
+     "bytes": 3553520,
+     "sha256": "5ef6063787422853ce24810c06a7722dffb750950b1725a2d92f8b0a254d94eb"
+    },
+    "run_10014.npz": {
+     "split": "test_breach",
+     "run": 10014,
+     "bytes": 1909690,
+     "sha256": "610dc1273f4af567c49bc639e04790e933372d3df6e6949643a97845b4c34fc0"
+    },
+    "run_10015.npz": {
+     "split": "test_breach",
+     "run": 10015,
+     "bytes": 2817396,
+     "sha256": "5edd3f8b6e3de172168b049269ac4a103df2133307ba2c4cd14d3aa375ddb4a7"
+    },
+    "run_10016.npz": {
+     "split": "test_breach",
+     "run": 10016,
+     "bytes": 3907315,
+     "sha256": "cc39386a4bfac9eafd25ff6ccdd3d8124c41f1e975d83808ed76db2cc8acb6a6"
+    },
+    "run_10017.npz": {
+     "split": "test_breach",
+     "run": 10017,
+     "bytes": 1878796,
+     "sha256": "8ec9ff40f514995401c7fced5a79e18feff31cef5b5b38976164f7df02bcd2cb"
+    },
+    "run_10018.npz": {
+     "split": "test_breach",
+     "run": 10018,
+     "bytes": 2638887,
+     "sha256": "32ec20d9cd7956a11e9348381227a326161219842befb873f101bb8b0a589579"
+    },
+    "run_10019.npz": {
+     "split": "test_breach",
+     "run": 10019,
+     "bytes": 3700192,
+     "sha256": "19a0a3b29b4d4c5daad043f60409fc4ca41c78ad40bc78094b6e98a4bb1a7709"
+    },
+    "run_10020.npz": {
+     "split": "test_breach",
+     "run": 10020,
+     "bytes": 3652562,
+     "sha256": "e4bfa4019e3adeea1df2fa526ab3cb9173419f977d3236f0d19450e5f8a9f11c"
+    },
+    "run_15001.npz": {
+     "split": "test_big",
+     "run": 15001,
+     "bytes": 8248142,
+     "sha256": "a01ba4106fdc1e6ee7701ab40dee5a632976615dacb25a3d3578cf69db84a81d"
+    },
+    "run_15002.npz": {
+     "split": "test_big",
+     "run": 15002,
+     "bytes": 11372732,
+     "sha256": "8fc443b788cc3040d07645d60e8f93cfbe3474135a82c534acd29168667a730a"
+    },
+    "run_15003.npz": {
+     "split": "test_big",
+     "run": 15003,
+     "bytes": 15850634,
+     "sha256": "de5fd46d2f193ce2cfde67ffaa8570871b66014e0ef123c779c55bdf34252c7d"
+    },
+    "run_15004.npz": {
+     "split": "test_big",
+     "run": 15004,
+     "bytes": 10612688,
+     "sha256": "c2077e3a96a3e2dedd580707c2f8f490a0e30527692b041423c68badb7cda8aa"
+    },
+    "run_15005.npz": {
+     "split": "test_big",
+     "run": 15005,
+     "bytes": 23264524,
+     "sha256": "820c688f7b0a980bf74068cae3ee317ad3f0af0b70a602d7300c654a02cc25aa"
+    },
+    "run_15006.npz": {
+     "split": "test_big",
+     "run": 15006,
+     "bytes": 19637810,
+     "sha256": "6d04ed0a68d2e6cdf44866061c545af21acb280998af9206dfc137fb11da9cf7"
+    },
+    "run_15007.npz": {
+     "split": "test_big",
+     "run": 15007,
+     "bytes": 9614648,
+     "sha256": "96c7fe8edd3f8f8a369781d2b61e50b22665bb17441c82d9f7975b1d6b03197b"
+    },
+    "run_15008.npz": {
+     "split": "test_big",
+     "run": 15008,
+     "bytes": 21316588,
+     "sha256": "7964231fa4d333d12bebf882fc1659ee4d7c943b924104b1d66bf324e2b9b343"
+    },
+    "run_15009.npz": {
+     "split": "test_big",
+     "run": 15009,
+     "bytes": 10620495,
+     "sha256": "f680adbbc397013f4aa996206b38b2cc11de2423b3eee80b0e43862216744ddb"
+    },
+    "run_15010.npz": {
+     "split": "test_big",
+     "run": 15010,
+     "bytes": 15090094,
+     "sha256": "d0b68ede52de712363a001d054464d87196e00efb08796753eb3c57662c00db4"
+    }
+   },
+   "n_files": 51,
+   "total_bytes": 241104076
+  }
+ }
+}

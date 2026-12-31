@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+notes/
+tests/
+release_data/
+runs/
+results/
+verify_*.json
